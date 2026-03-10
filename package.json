@@ -1,0 +1,11 @@
+{
+  "name": "tech-event-website",
+  "version": "1.0.0",
+  "description": "A static website for a 1-day tech event.",
+  "main": "generate_website.js",
+  "scripts": {
+    "build": "node generate_website.js"
+  },
+  "author": "",
+  "license": "ISC"
+}

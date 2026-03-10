@@ -1,0 +1,16 @@
+# Node.js
+node_modules/
+npm-debug.log
+.yarn-integrity
+
+# Build artifacts
+dist/
+
+# Gemini CLI
+.gemini/
+
+# Editor/OS artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "talk1",
+    "title": "Introduction to AI in Everyday Life",
+    "speakers": ["Dr. Alice Smith"],
+    "category": ["AI", "Beginner"],
+    "duration": 60,
+    "description": "An exciting overview of how artificial intelligence is already shaping our daily routines, from smart assistants to personalized recommendations."
+  },
+  {
+    "id": "talk2",
+    "title": "Building Scalable Microservices with Node.js",
+    "speakers": ["Bob Johnson", "Carol White"],
+    "category": ["Backend", "Node.js", "Architecture"],
+    "duration": 60,
+    "description": "Dive deep into best practices for designing and implementing scalable microservices using Node.js, covering topics like API gateways, service discovery, and containerization."
+  },
+  {
+    "id": "talk3",
+    "title": "Frontend Frameworks: A Comparative Analysis",
+    "speakers": ["David Green"],
+    "category": ["Frontend", "Web Development"],
+    "duration": 60,
+    "description": "A comprehensive comparison of popular frontend frameworks like React, Angular, and Vue.js, helping you choose the right tool for your next project."
+  },
+  {
+    "id": "talk4",
+    "title": "Cybersecurity Essentials for Developers",
+    "speakers": ["Eve Black"],
+    "category": ["Security", "Development"],
+    "duration": 60,
+    "description": "Learn crucial cybersecurity principles and common vulnerabilities that every developer should know to build more secure applications."
+  },
+  {
+    "id": "talk5",
+    "title": "Data Visualization with D3.js",
+    "speakers": ["Frank Blue"],
+    "category": ["Data Science", "Frontend", "Visualization"],
+    "duration": 60,
+    "description": "Unleash the power of D3.js to create stunning and interactive data visualizations. This talk covers fundamental concepts and practical examples."
+  },
+  {
+    "id": "talk6",
+    "title": "The Future of Cloud Computing: Serverless and Beyond",
+    "speakers": ["Grace Red"],
+    "category": ["Cloud", "Serverless", "Future Tech"],
+    "duration": 60,
+    "description": "Explore the evolving landscape of cloud computing, focusing on serverless architectures, their benefits, challenges, and what comes next."
+  }
+]
